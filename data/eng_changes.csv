@@ -1,0 +1,51 @@
+ecr_id,material_code,change_type,from_rev,to_rev,effective_date,reason,status
+ECR-0001,HM-PU-0003,Supplier Change,C,D,2024-08-04,Supplier EOL,Approved
+ECR-0002,IV-PU-0008,Obsolete,B,C,2024-07-21,Compliance,Approved
+ECR-0003,SV-RM-0007,Spec Update,B,C,2024-05-17,Quality improvement,Approved
+ECR-0004,HM-PU-0021,Supplier Change,D,D,2024-04-08,Quality improvement,Approved
+ECR-0005,SV-RM-0011,Spec Update,B,C,2024-06-06,Quality improvement,Approved
+ECR-0006,MT-RM-0020,Cost Update,D,D,2024-05-26,Quality improvement,Pending
+ECR-0007,SN-SF-0018,Spec Update,A,B,2024-07-22,Supplier EOL,Rejected
+ECR-0008,PL-RM-0013,Obsolete,B,C,2024-03-22,Compliance,Approved
+ECR-0009,CB-RM-0018,Obsolete,A,B,2024-08-23,Quality improvement,Approved
+ECR-0010,CB-PU-0001,Supplier Change,A,B,2024-03-21,Compliance,Approved
+ECR-0011,MT-SF-0011,Spec Update,D,D,2024-04-05,Supplier EOL,Rejected
+ECR-0012,CB-RM-0006,Spec Update,B,C,2024-06-04,Cost down,Approved
+ECR-0013,SN-RM-0014,Spec Update,A,B,2024-03-11,Quality improvement,Pending
+ECR-0014,SN-SF-0010,Supplier Change,A,B,2024-05-05,Supplier EOL,Approved
+ECR-0015,SN-RM-0008,Obsolete,B,C,2024-09-03,Supplier EOL,Approved
+ECR-0016,HM-PU-0019,Obsolete,B,C,2024-08-11,Compliance,Pending
+ECR-0017,CB-SF-0009,Spec Update,D,D,2024-05-13,Quality improvement,Approved
+ECR-0018,CB-SF-0008,Spec Update,A,B,2024-07-27,Compliance,Approved
+ECR-0019,PL-RM-0013,Supplier Change,B,C,2024-08-06,Supplier EOL,Approved
+ECR-0020,HM-PU-0003,Cost Update,C,D,2024-04-11,Supplier EOL,Approved
+ECR-0021,PL-SF-0007,Supplier Change,C,D,2024-07-30,Compliance,Pending
+ECR-0022,IV-RM-0017,Supplier Change,D,D,2024-06-04,Supplier EOL,Approved
+ECR-0023,IV-RM-0015,Supplier Change,C,D,2024-07-26,Compliance,Approved
+ECR-0024,IV-RM-0012,Cost Update,A,B,2024-04-01,Cost down,Approved
+ECR-0025,HM-RM-0019,Cost Update,A,B,2024-06-18,Design change,Approved
+ECR-0026,SN-RM-000,Spec Update,B,C,2024-03-18,Compliance,Pending
+ECR-0027,CB-RM-0015,Obsolete,A,B,2024-06-19,Compliance,Approved
+ECR-0028,HM-PU-0010,Cost Update,C,D,2024-09-22,Compliance,Approved
+ECR-0029,PS-SF-0004,Spec Update,D,D,2024-09-12,Quality improvement,Approved
+ECR-0030,SV-PU-0010,Supplier Change,C,D,2024-04-03,Cost down,Approved
+ECR-0031,SN-PU-0022,Obsolete,A,B,2024-03-25,Quality improvement,Approved
+ECR-0032,HM-RM-0011,Cost Update,A,B,2024-05-31,Supplier EOL,Approved
+ECR-0033,MT-SF-0011,Cost Update,D,D,2024-08-31,Compliance,Approved
+ECR-0034,CB-SF-0003,Cost Update,D,D,2024-07-26,Design change,Pending
+ECR-0035,SN-PU-0008,Spec Update,C,D,2024-07-22,Design change,Approved
+ECR-0036,SN-RM-0011,Cost Update,D,D,2024-04-16,Design change,Approved
+ECR-0037,SN-PU-0031,Supplier Change,B,C,2024-05-01,Quality improvement,Approved
+ECR-0038,SN-SF-0011,Spec Update,C,D,2024-06-18,Design change,Approved
+ECR-0039,IV-SF-0013,Supplier Change,B,C,2024-04-29,Compliance,Pending
+ECR-0040,CB-SF-0017,Spec Update,A,B,2024-09-22,Quality improvement,Approved
+ECR-0041,PS-PU-0015,Spec Update,A,B,2024-07-25,Compliance,Approved
+ECR-0042,HM-PU-0021,Cost Update,D,D,2024-03-22,Cost down,Approved
+ECR-0043,HM-RM-0007,Spec Update,A,B,2024-06-18,Design change,Approved
+ECR-0044,CB-PU-0013,Cost Update,C,D,2024-03-28,Compliance,Approved
+ECR-0045,SN-PU-0014,Obsolete,A,B,2024-08-22,Supplier EOL,Approved
+ECR-0046,SV-PU-0011,Obsolete,D,D,2024-04-26,Design change,Approved
+ECR-0047,SN-RM-0008,Spec Update,B,C,2024-03-29,Cost down,Approved
+ECR-0048,PS-RM-0004,Cost Update,D,D,2024-04-06,Cost down,Approved
+ECR-0049,PS-SF-0002,Supplier Change,C,D,2024-06-17,Compliance,Approved
+ECR-0050,MT-SF-0002,Supplier Change,A,B,2024-04-24,Compliance,Approved

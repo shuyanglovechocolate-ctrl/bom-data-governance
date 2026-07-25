@@ -1,0 +1,151 @@
+{
+  "config": {
+    "n_materials": 600,
+    "seed": 5
+  },
+  "counts": {
+    "materials": 600,
+    "bom_lines": 1815,
+    "changes": 50,
+    "families": 8
+  },
+  "by_family": [
+    {
+      "fam": "HM",
+      "n": 81
+    },
+    {
+      "fam": "SV",
+      "n": 78
+    },
+    {
+      "fam": "SN",
+      "n": 77
+    },
+    {
+      "fam": "PL",
+      "n": 75
+    },
+    {
+      "fam": "PS",
+      "n": 73
+    },
+    {
+      "fam": "IV",
+      "n": 70
+    },
+    {
+      "fam": "CB",
+      "n": 70
+    },
+    {
+      "fam": "MT",
+      "n": 68
+    }
+  ],
+  "quality": {
+    "per_rule": {
+      "R1_coding": 74,
+      "R2_missing": 35,
+      "R3_duplicate": 40,
+      "R4_refint": 20,
+      "R5_cycle": 36,
+      "R6_value": 53
+    },
+    "examples": {
+      "R1_coding": "HM-RM-000",
+      "R2_missing": "row8:PS-RM-0021",
+      "R3_duplicate": "CB-FG-0001",
+      "R4_refint": "line1781:IV-SF-0002->XX-ZZ-8769",
+      "R5_cycle": "IV-SF-0012->PL-SF-0018->IV-SF-0012",
+      "R6_value": "row8:PS-RM-0021"
+    },
+    "total_violations": 258,
+    "quality_score": 0.9572,
+    "labels": {
+      "R1_coding": "Coding-rule violation",
+      "R2_missing": "Missing required field",
+      "R3_duplicate": "Duplicate material code",
+      "R4_refint": "BOM referential integrity",
+      "R5_cycle": "BOM cycle",
+      "R6_value": "Invalid value"
+    }
+  },
+  "structure": {
+    "cycles": 36,
+    "orphans": 33,
+    "max_bom_levels": 8
+  },
+  "impact": {
+    "n_changes": 50,
+    "avg_affected_fg": 18.92,
+    "max_affected_fg": 74,
+    "high_impact_changes": 35,
+    "top_changes": [
+      {
+        "ecr_id": "ECR-0032",
+        "material_code": "HM-RM-0011",
+        "change_type": "Cost Update",
+        "status": "Approved",
+        "affected_assemblies": 97,
+        "affected_finished_goods": 74
+      },
+      {
+        "ecr_id": "ECR-0002",
+        "material_code": "IV-PU-0008",
+        "change_type": "Obsolete",
+        "status": "Approved",
+        "affected_assemblies": 77,
+        "affected_finished_goods": 66
+      },
+      {
+        "ecr_id": "ECR-0043",
+        "material_code": "HM-RM-0007",
+        "change_type": "Spec Update",
+        "status": "Approved",
+        "affected_assemblies": 79,
+        "affected_finished_goods": 59
+      },
+      {
+        "ecr_id": "ECR-0037",
+        "material_code": "SN-PU-0031",
+        "change_type": "Supplier Change",
+        "status": "Approved",
+        "affected_assemblies": 61,
+        "affected_finished_goods": 52
+      },
+      {
+        "ecr_id": "ECR-0044",
+        "material_code": "CB-PU-0013",
+        "change_type": "Cost Update",
+        "status": "Approved",
+        "affected_assemblies": 54,
+        "affected_finished_goods": 45
+      },
+      {
+        "ecr_id": "ECR-0027",
+        "material_code": "CB-RM-0015",
+        "change_type": "Obsolete",
+        "status": "Approved",
+        "affected_assemblies": 50,
+        "affected_finished_goods": 40
+      },
+      {
+        "ecr_id": "ECR-0045",
+        "material_code": "SN-PU-0014",
+        "change_type": "Obsolete",
+        "status": "Approved",
+        "affected_assemblies": 46,
+        "affected_finished_goods": 40
+      },
+      {
+        "ecr_id": "ECR-0008",
+        "material_code": "PL-RM-0013",
+        "change_type": "Obsolete",
+        "status": "Approved",
+        "affected_assemblies": 51,
+        "affected_finished_goods": 39
+      }
+    ]
+  }
+}

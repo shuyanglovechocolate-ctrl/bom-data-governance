@@ -1,0 +1,7 @@
+# Core pipeline (generate / load / validate / analyse / report) uses the Python
+# standard library only, including sqlite3 — nothing to install.
+#
+# Optional extras:
+streamlit>=1.30      # interactive console:  streamlit run app/streamlit_app.py
+pytest>=7.0          # test runner (suite also runs via python tests/test_governance.py)
+openpyxl>=3.1        # only if you want to export the reports to .xlsx
